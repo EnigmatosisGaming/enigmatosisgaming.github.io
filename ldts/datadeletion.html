@@ -29,15 +29,18 @@
 <body>
 
   <h1>Data Deletion Request Instructions</h1>
-  <p><strong>Effective Date:</strong> October 14, 2026</p>
-  <p>This document explains how users of <strong>Liar's Dice: Tavern Showdown</strong> ("the App"), developed by <strong>EnigmatosisGaming</strong>, can request the deletion of their user data in accordance with Google Play's User Data and Data Deletion policies.</p>
+  <p><strong>Effective Date:</strong> December 27, 2026</p>
+  <p>This document explains how users of <strong>Liar's Dice: Tavern Showdown</strong> ("the App"), developed by <strong>Sean Ellis-Slattery (d/b/a Enigmatosis Gaming)</strong>, can request the deletion of their user data in accordance with Google Play's User Data and Data Deletion policies.</p>
 
   <h2>1. Overview of Data Associated with the App</h2>
-  <p>EnigmatosisGaming prioritizes player privacy. We do not require an EnigmatosisGaming user account, nor do we host personal player records on private servers. Data associated with the App falls into the following categories:</p>
+  <p>Enigmatosis Gaming prioritizes player privacy. We do not require an email/password account. Data associated with the App falls into the following categories:</p>
 
   <ul>
     <li>
-      <strong>Local Gameplay Data &amp; Preferences:</strong> Saved game states, sound and rule settings, and local statistics are stored exclusively on your device storage via local preferences.
+      <strong>Local Gameplay Data &amp; Preferences:</strong> Saved game states, sound and rule settings, match history, achievements, and local profile preferences are stored on your device storage.
+    </li>
+    <li>
+      <strong>Online Multiplayer Profile &amp; Match Data (Firebase Auth &amp; Cloud Firestore):</strong> If you play online 1v1 Quick Match, Firebase Anonymous Authentication assigns an anonymous user ID (UID), and Cloud Firestore stores your chosen display name, title, avatar/color selection, ELO rating, and active match state.
     </li>
     <li>
       <strong>Google Play Games Services (Optional):</strong> If you choose to sign in with your Google Play Games account, your Gamer ID, achievements, and cloud game saves are managed by Google.
@@ -63,7 +66,7 @@
     <strong>Subject:</strong> <code>Data Deletion Request - Liar's Dice: Tavern Showdown</code></p>
     <p>Please include the following information to help us identify any relevant records:</p>
     <ul>
-      <li>Your Google Play Games Gamer ID or profile name (if signed in).</li>
+      <li>Your in-game display name, Google Play Games Gamer ID (if signed in), or approximate ELO rating so we can locate your Cloud Firestore multiplayer profile.</li>
       <li>A description of the data you would like deleted.</li>
       <li>Approximate date/time of any support or bug correspondence, if applicable.</li>
     </ul>
@@ -108,6 +111,7 @@
 
   <h3>Data Deleted Upon Request</h3>
   <ul>
+    <li>Your Cloud Firestore multiplayer profile record (display name, title, avatar/color, and ELO rating) and any associated matchmaking tickets.</li>
     <li>Any correspondence, support tickets, and associated contact information.</li>
     <li>Direct developer associations between your Gamer ID and test or feedback logs.</li>
     <li>All local application data upon executing the local clear storage procedure.</li>
@@ -134,6 +138,7 @@
   <div class="footer">
     <p>
       <a href="../index.html">&larr; Return to Enigmatosis Gaming</a> &bull; 
+      <a href="termsofservice.html">Terms of Service</a> &bull; 
       <a href="privacypolicy.html">Privacy Policy</a>
     </p>
     &copy; 2026 EnigmatosisGaming. All rights reserved.

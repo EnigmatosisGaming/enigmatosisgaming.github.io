@@ -5,19 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy - Liar's Dice: Tavern Showdown</title>
   <style>
-    body { 
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
-      line-height: 1.6; 
-      background-color: #000000; 
-      color: #e0e0e0; 
-      max-width: 800px; 
-      margin: 40px auto; 
-      padding: 0 20px; 
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #000000;
+      color: #e0e0e0;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
     }
     h1 { color: #ffffff; border-bottom: 2px solid #FFD54F; padding-bottom: 10px; }
     h2 { color: #f0f0f0; margin-top: 28px; }
+    h3 { color: #e4e4e4; margin-top: 20px; }
     a { color: #64B5F6; }
     a:hover { color: #90CAF9; }
+    ul, ol { padding-left: 24px; }
+    li { margin-bottom: 8px; }
     .footer { margin-top: 40px; font-size: 0.9em; color: #888888; border-top: 1px solid #222222; padding-top: 15px; }
     .footer a { color: #888888; text-decoration: underline; }
   </style>
@@ -25,27 +28,41 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> October 14, 2026</p>
+  <p><strong>Effective Date:</strong> December 27, 2026</p>
   <p><strong>Original Version Effective Date:</strong> October 14, 2026</p>
-  <p>This Privacy Policy explains how <strong>EnigmatosisGaming</strong> ("we", "us", or "our") handles information in connection with the mobile application <strong>Liar's Dice: Tavern Showdown</strong> (the "App").</p>
+  <p>This Privacy Policy explains how <strong>Sean Ellis-Slattery</strong>, operating as <strong>Enigmatosis Gaming</strong> ("we", "us", or "our"), collects, uses, and handles information in connection with the mobile application <strong>Liar's Dice: Tavern Showdown</strong> (the "App").</p>
 
-  <h2>1. Information We Do Not Collect</h2>
-  <p>We believe in privacy and simplicity. EnigmatosisGaming does not collect, transmit, or store any personally identifiable information (such as your name, email address, physical address, or phone number). The App does not require user registration or account creation.</p>
-  <p>All gameplay data, custom game configurations, preferences, and saved game states are stored exclusively locally on your device.</p>
+  <h2>1. Information We Do Not Directly Collect</h2>
+  <p>We prioritize player privacy and simplicity. The App does not require you to register an Enigmatosis Gaming account with an email address, password, phone number, or physical address. We do not collect or store payment card or banking details (any optional in-app purchases, such as "Remove Ads", are processed exclusively by Google Play Billing).</p>
 
-  <h2>2. Third-Party Services & Advertising (Google AdMob)</h2>
-  <p>To support the free development of this App, we display advertisements provided by <strong>Google AdMob</strong>. Google AdMob may automatically collect and process certain data in accordance with Google's Privacy Policy, including:</p>
+  <h2>2. Local Data Stored on Your Device</h2>
+  <p>Gameplay preferences, custom rule configurations, saved game states, match history, achievements, local profile customizations (chosen player name, title, avatar, and theme color), and cached ELO rating are stored locally on your device.</p>
+
+  <h2>3. Online Multiplayer &amp; Cloud Services (Google Firebase)</h2>
+  <p>To support optional 1v1 online multiplayer matchmaking, ranked ELO ratings, and app stability, the App uses <strong>Google Firebase</strong> services:</p>
+  <ul>
+    <li><strong>Firebase Authentication (Anonymous Sign-In):</strong> Generates a random, anonymous user identifier (UID) on your device so you can join online matches and track your ELO rating without creating a traditional account.</li>
+    <li><strong>Cloud Firestore:</strong> Stores your public multiplayer profile fields (your chosen display name, title, avatar/color selection, ELO rating, and last-active timestamp), active matchmaking queue tickets, and live match state/dice hands required to synchronize 1v1 matches in real time.</li>
+    <li><strong>Firebase Crashlytics:</strong> Collects anonymized crash logs, stack traces, and basic device/OS diagnostics (such as device model and OS version) to help us identify and fix bugs.</li>
+  </ul>
+  <p>Please avoid entering sensitive personal information (such as your real full name, email address, or phone number) as your in-game display name, as your chosen display name is visible to opponents during online matches.</p>
+
+  <h2>4. Google Play Games Services (Optional)</h2>
+  <p>If you choose to sign in with <strong>Google Play Games Services</strong>, your Play Games Gamer Tag, profile, and unlocked achievements are processed by Google in accordance with Google's Privacy Policy. Sign-in is entirely optional.</p>
+
+  <h2>5. Advertising (Google AdMob)</h2>
+  <p>To support the free version of this App, we display advertisements provided by <strong>Google AdMob</strong>. Google AdMob may automatically collect and process certain data in accordance with Google's Privacy Policy, including:</p>
   <ul>
     <li>Device information (such as device model, operating system version, and system language)</li>
     <li>Unique device identifiers (such as the Google Advertising ID)</li>
     <li>Approximate location data derived from IP addresses</li>
     <li>Ad interaction and performance metrics</li>
   </ul>
-  <p>For more information on how Google uses data collected through advertising partner apps, please visit:  
+  <p>For more information on how Google uses data collected through advertising partner apps, please visit:
     <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.
   </p>
 
-  <h2>3. Managing and Opting Out of Personalized Ads</h2>
+  <h2>6. Managing and Opting Out of Personalized Ads</h2>
   <p>You can control or reset your advertising preferences and opt out of personalized advertisements directly through your Android device settings:</p>
   <ul>
     <li>Open your device's <strong>Settings</strong> app.</li>
@@ -53,26 +70,28 @@
     <li>Select <strong>Reset advertising ID</strong> or <strong>Delete advertising ID</strong>, or toggle on <strong>Opt out of Ads Personalization</strong>.</li>
   </ul>
 
-  <h2>4. Children's Privacy</h2>
-  <p>Liar's Dice: Tavern Showdown is not directed toward children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can take appropriate steps.</p>
+  <h2>7. Children's Privacy</h2>
+  <p>We do not knowingly collect personally identifiable information from children under 13 years of age (or under the applicable age of digital consent in the EEA/UK) without verifiable parental consent. Minors under the applicable age should use the App only with the permission and supervision of a parent or legal guardian. If you believe a child has provided personal information to us (for example, via a display name or support email), please contact us and we will promptly delete it.</p>
 
-  <h2>5. Changes to This Privacy Policy</h2>
+  <h2>8. Data Deletion Requests</h2>
+  <p>To request the deletion of your user data (including your Firebase multiplayer profile/ELO data) or learn how to manage and remove data stored locally or by third-party services (such as Google Play Games, Google AdMob, or Firebase), please follow our <a href="datadeletion.html">Data Deletion Request Instructions</a>.</p>
+
+  <h2>9. Changes to This Privacy Policy</h2>
   <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Effective Date".</p>
 
-  <h2>6. Contact Us</h2>
+  <h2>10. Contact Us</h2>
   <p>If you have any questions or suggestions regarding this Privacy Policy, please contact us at:</p>
-  <p><strong>EnigmatosisGaming</strong><br>
+  <p><strong>Sean Ellis-Slattery (d/b/a Enigmatosis Gaming)</strong><br>
+  Locations: California and Oregon, United States<br>
   Email: <a href="mailto:EnigmatosisGaming@gmail.com">EnigmatosisGaming@gmail.com</a></p>
-
-  <h2>7. Data Deletion Requests</h2>
-  <p>To request the deletion of your user data or learn how to manage and remove data stored by third-party services (such as Google Play Games, Google AdMob, or Firebase), please follow our <a href="datadeletion.html">Data Deletion Request Instructions</a>.</p>
 
   <div class="footer">
     <p>
-      <a href="../index.html">&larr; Return to Enigmatosis Gaming</a> &bull; 
+      <a href="../index.html">&larr; Return to Enigmatosis Gaming</a> &bull;
+      <a href="termsofservice.html">Terms of Service</a> &bull;
       <a href="datadeletion.html">Data Deletion Instructions</a>
     </p>
-    &copy; 2026 EnigmatosisGaming. All rights reserved.
+    &copy; 2026 Sean Ellis-Slattery / Enigmatosis Gaming. All rights reserved.
   </div>
 
 </body>
